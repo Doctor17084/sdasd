@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Wagora Supply</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="contact-page">
+    <!-- ნავიგაცია -->
+    <header class="header-container">
+      <nav class="navbar">
+        <!-- მარცხენა მხარე: ლოგო -->
+        <div class="nav-left">
+          <a href="index.html" class="logo">WAGORA</a>
+        </div>
+
+        <!-- ცენტრალური მენიუ: ლინკები -->
+        <div class="nav-center" id="nav-menu">
+          <ul class="nav-links">
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="shop.html">SHOP</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="services.html">SERVICE</a></li>
+          </ul>
+        </div>
+
+        <!-- ჰამბურგერი (მხოლოდ მობილურზე გამოსაჩენად) -->
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <!-- მარჯვენა მხარე: კონტროლები -->
+        <div class="nav-right">
+          <div class="nav-user-controls">
+            <div class="login">
+               <a class="login-icon" href="login.html"><i class="fa-solid fa-circle-user"></i></a> 
+              <a class="logos"
+                href="login.html"
+                style="text-decoration: none; color: inherit; font-weight: 700"
+                >Log In</a
+              >
+            </div>
+            <div class="cart">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span class="cart-count">0</span>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="contact-main-content">
+      <!-- Title -->
+      <section class="contact-title-section">
+        <h1>Contact</h1>
+      </section>
+
+      <!-- Main Contact Grid -->
+      <div class="contact-grid-wrapper">
+        <div class="contact-top-grid">
+          <!-- Get in Touch Form -->
+          <div class="contact-card form-card">
+            <h2>Get in Touch</h2>
+            <form class="contact-form">
+              <div class="form-row">
+                <div class="input-group">
+                  <label>First name *</label>
+                  <input type="text" required />
+                </div>
+                <div class="input-group">
+                  <label>Last name *</label>
+                  <input type="text" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="input-group">
+                  <label>Email *</label>
+                  <input type="email" required />
+                </div>
+                <div class="input-group">
+                  <label>Phone</label>
+                  <input type="text" />
+                </div>
+              </div>
+              <div class="input-group full-width">
+                <label>Write a message</label>
+                <textarea rows="4"></textarea>
+              </div>
+              <button type="submit" class="submit-btn">Submit</button>
+            </form>
+          </div>
+
+          <!-- Store Hours -->
+          <div class="contact-card hours-card">
+            <h2>Store Hours & Pickup</h2>
+            <div class="info-block">
+              <div class="info-label">Local Pickup</div>
+              <div class="info-text">
+                We offer a warm, tactile experience for our community. Simply
+                visit our boutique for a curated selection of premium
+                essentials.
+              </div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Store Hours</div>
+              <div class="info-text">
+                Mon – Fri: 10:00 AM – 6:00 PM<br />
+                Sat: 10:00 AM – 4:00 PM<br />
+                Sun: Closed
+              </div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Visit Us</div>
+              <div class="info-text">
+                123 Pet Lane<br />Curated City, ST 12345
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-bottom-grid">
+          <!-- Leash Image -->
+          <div class="visual-card leash-img">
+            <img
+              src="https://static.wixstatic.com/media/c837a6_12a8367815e94edc8ecb1e84351be46f~mv2.png"
+              alt="Dog leashes"
+            />
+          </div>
+          <!-- Map Iframe -->
+          <div class="visual-card map-card">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.123!2d-122.392!3d37.766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDQ1JzU3LjYiTiAxMjLCsDIzJzMxLjIiVw!5e0!3m2!1sen!2sus!4v1653456789000!5m2!1sen!2sus"
+              width="100%"
+              height="100%"
+              style="border: 0; border-radius: 40px"
+              allowfullscreen=""
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Section -->
+      <section class="faq-section">
+        <h2 class="faq-title">Common Questions</h2>
+        <div class="faq-container">
+          <div class="faq-tabs">
+            <span class="active">General</span>
+            <span>Setting up FAQs</span>
+          </div>
+          <div class="faq-list">
+            <div class="faq-item open">
+              <div class="faq-header">
+                <h3>What is an FAQ section?</h3>
+                <i class="fa-solid fa-chevron-up"></i>
+              </div>
+              <div class="faq-body">
+                <p>
+                  An FAQ section can be used to quickly answer common questions
+                  about your business like "Where do you ship to?", "What are
+                  your opening hours?", or "How can I book a service?".
+                </p>
+                <div class="faq-socials">
+                  <i class="fa-brands fa-facebook"></i>
+                  <i class="fa-brands fa-twitter"></i>
+                  <i class="fa-brands fa-linkedin"></i>
+                  <i class="fa-solid fa-link"></i>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-header">
+                <h3>Why do FAQs matter?</h3>
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-header">
+                <h3>Where can I add my FAQs?</h3>
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ფუთერი (Reveal Effect-ით) -->
+    <footer class="about-footer">
+      <div class="footer-inner">
+        <div class="footer-left-content">
+          <div class="footer-logo">WAGORA</div>
+          <ul class="footer-links">
+            <li><a href="#">Accessibility Statement</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+          <div class="footer-contact">
+            <p>500 Terry Francine Street,<br />San Francisco, CA 94158</p>
+            <p><a href="mailto:info@mysite.com">info@mysite.com</a></p>
+            <p>123-456-7890</p>
+          </div>
+          <div class="footer-socials">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+          <div class="footer-bottom-text">
+            <p>© 2035 by Wagora.</p>
+            <p>Powered and secured by <a href="#">Wix</a></p>
+          </div>
+        </div>
+        <div class="footer-right-image">
+          <img
+            src="https://static.wixstatic.com/media/c837a6_2797fb3fdf7a4d9da2b56c855a4a2b8a~mv2.png"
+            alt="Dog with toy"
+          />
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const hamburger = document.getElementById("hamburger");
+      const navMenu = document.getElementById("nav-menu");
+      hamburger.onclick = () => {
+        hamburger.classList.toggle("active");
+        navMenu.classList.toggle("active");
+      };
+    </script>
+  </body>
+</html>

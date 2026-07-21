@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wagora - Premium Pet Store</title>
+    <!-- Google Font: Fredoka -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="shop-page">
+    <!-- ნავიგაცია -->
+    
+    <header class="header-container">
+      <nav class="navbar">
+        <!-- მარცხენა მხარე: ლოგო -->
+        <div class="nav-left">
+          <a href="index.html" class="logo">WAGORA</a>
+        </div>
+
+        <!-- ცენტრალური მენიუ: ლინკები -->
+        <div class="nav-center" id="nav-menu">
+          <ul class="nav-links">
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="shop.html">SHOP</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="services.html">SERVICE</a></li>
+          </ul>
+        </div>
+
+        <!-- ჰამბურგერი (მხოლოდ მობილურზე გამოსაჩენად) -->
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <!-- მარჯვენა მხარე: კონტროლები -->
+        <div class="nav-right">
+          <div class="nav-user-controls">
+            <div class="logins">
+              <a class="login-icon" href="login.html"><i class="fa-solid fa-circle-user"></i></a>          
+              <a class="logos"
+                href="login.html"
+                style="text-decoration: none; color: inherit; font-weight: 700"
+                >Log In</a
+              >
+            </div>
+            <div class="cart">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span class="cart-count">0</span>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero სექცია -->
+    <main class="hero-section">
+      <div class="hero-card">
+        <h1>Happy<br />Tails Start<br />Here</h1>
+        <p>Curated essentials for every wag, purr and hop</p>
+        <button class="shop-now-btn">Shop<br />Now</button>
+      </div>
+    </main>
+
+    <!-- საყელოს გამყოფი (Divider) -->
+    <div class="collar-divider">
+      <img src="image/first.png" alt="Collar Divider" />
+    </div>
+
+    <!-- კატეგორიების სექცია -->
+    <section class="categories-section">
+      <h2 class="category-main-title">Happy Tails Start Here</h2>
+      <div class="category-grid">
+        <div class="cat-card yellow-card">
+          <div class="img-box">
+            <div class="circle"></div>
+            <img
+              src="https://static.wixstatic.com/media/c837a6_5e696cda9b2b4c69a496da7261af316f~mv2.png"
+              alt="Dogs"
+            />
+          </div>
+          <h3>Dogs</h3>
+        </div>
+        <div class="cat-card pink-card">
+          <div class="img-box">
+            <div class="circle"></div>
+            <img
+              src="https://static.wixstatic.com/media/c837a6_7e570a06a3f349908c55687fad080fe7~mv2.png"
+              alt="Cats"
+            />
+          </div>
+          <h3>Cats</h3>
+        </div>
+        <div class="cat-card maroon-card">
+          <div class="img-box">
+            <div class="circle"></div>
+            <img
+              src="https://static.wixstatic.com/media/c837a6_fe5b79d447f847d4b8c003d0511d7712~mv2.png"
+              alt="Small pets"
+            />
+          </div>
+          <h3>Small pets</h3>
+        </div>
+        <div class="cat-card grey-card">
+          <div class="img-box">
+            <div class="circle"></div>
+            <img
+              src="https://static.wixstatic.com/media/c837a6_cdcf875f56b14315baab53890750cc27~mv2.png"
+              alt="Birds"
+            />
+          </div>
+          <h3 class="lowercase">birds</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Sellers სექცია -->
+    <section class="best-sellers">
+      <h2 class="best-sellers-title">Best Sellers</h2>
+      <div class="best-sellers-grid">
+        <div class="seasonal-card">
+          <div class="seasonal-img">
+            <img
+              src="https://static.wixstatic.com/media/c837a6_856c041c3ef34bb286223f5f41e69eab~mv2.png"
+              alt="Seasonal Gear"
+            />
+          </div>
+          <div class="seasonal-content">
+            <div class="text-side">
+              <h2>Seasonal<br />Gear</h2>
+              <p>
+                Curated essentials for every wag, purr, and hop. Discover our
+                latest additions designed for you.
+              </p>
+            </div>
+            <button class="shop-arrivals-btn">Shop New<br />Arrivals</button>
+          </div>
+        </div>
+
+        <div class="product-column">
+          <div class="product-item maroon-item">
+            <div class="product-white-box">
+              <img
+                src="https://static.wixstatic.com/media/c837a6_132c9b8eec6444ae988871956b2e5964~mv2.png"
+                alt="Ruff Wheels"
+              />
+            </div>
+            <div class="product-info">
+              <span>Ruff Wheels</span><span>$8.00</span>
+            </div>
+          </div>
+          <div class="product-item yellow-item">
+            <div class="product-white-box">
+              <img
+                src="https://static.wixstatic.com/media/c837a6_7afba4aa38f0463ba11850cf2b0dd198~mv2.png"
+                alt="Paw Feast"
+              />
+            </div>
+            <div class="product-info">
+              <span>Paw Feast</span><span>$3.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- How It Works სექცია -->
+    <section class="how-it-works">
+      <div class="hiw-header">
+        <h2 class="hiw-main-title">How It Works</h2>
+        <p class="hiw-subtitle">
+          We believe in the joy of the wag and the purr. <br />
+          Here's how we make it easy for you.
+        </p>
+      </div>
+
+      <div class="hiw-grid">
+        <!-- ქარდი 1 -->
+        <div class="hiw-card">
+          <div class="hiw-card-top">
+            <span class="hiw-dot"></span>
+            <i class="fa-solid fa-box-open hiw-icon"></i>
+          </div>
+          <h3>Local Pickup</h3>
+          <p>
+            Visit our boutique in person for a curated selection of premium
+            essentials and eco-friendly toys.
+          </p>
+        </div>
+
+        <!-- ქარდი 2 -->
+        <div class="hiw-card">
+          <div class="hiw-card-top">
+            <span class="hiw-dot"></span>
+            <i class="fa-solid fa-truck hiw-icon"></i>
+          </div>
+          <h3>Curated Delivery</h3>
+          <p>
+            We handle the logistics so you can focus on the wag. Safe,
+            sustainable shipping for your furry friends.
+          </p>
+        </div>
+
+        <!-- ქარდი 3 -->
+        <div class="hiw-card">
+          <div class="hiw-card-top">
+            <span class="hiw-dot"></span>
+            <i class="fa-solid fa-bell hiw-icon"></i>
+          </div>
+          <h3>Subscription Benefits</h3>
+          <p>
+            Get our best-selling nutrition and smart-care accessories delivered
+            monthly with free local pickup options.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- შეფასებების სექცია -->
+    <section class="testimonials-section">
+      <h2 class="testimonials-main-title">Voices of the Wagora Community</h2>
+
+      <div class="testimonials-container">
+        <!-- ქარდი 1: Sarah M. (იყენებს შენს Dogs ლინკს) -->
+        <div class="testimonial-card card-yellow card-down">
+          <div class="testimonial-avatar">
+            <img
+              src="https://static.wixstatic.com/media/c837a6_5e696cda9b2b4c69a496da7261af316f~mv2.png"
+              alt="Sarah M."
+            />
+          </div>
+          <div class="testimonial-content">
+            <p>
+              "The food has completely changed our pup's energy levels. Wagora
+              Supply is our go-to for everything pet-related."
+            </p>
+            <span class="testimonial-author">Sarah M.</span>
+          </div>
+        </div>
+
+        <!-- ქარდი 2: James L. (იყენებს შენს Cats ლინკს) -->
+        <div class="testimonial-card card-pink">
+          <div class="testimonial-avatar">
+            <img
+              src="https://static.wixstatic.com/media/c837a6_7e570a06a3f349908c55687fad080fe7~mv2.png"
+              alt="James L."
+            />
+          </div>
+          <div class="testimonial-content">
+            <p>
+              "We love the eco-friendly toys. It's so refreshing to shop with a
+              brand that cares about the planet as much as our pets."
+            </p>
+            <span class="testimonial-author">James L.</span>
+          </div>
+        </div>
+
+        <!-- ქარდი 3: Elena R. (იყენებს შენს Small Pets ლინკს) -->
+        <div class="testimonial-card card-grey card-down">
+          <div class="testimonial-avatar">
+            <img
+              src="https://static.wixstatic.com/media/c837a6_fe5b79d447f847d4b8c003d0511d7712~mv2.png"
+              alt="Elena R."
+            />
+          </div>
+          <div class="testimonial-content">
+            <p>
+              "The small pet section is incredibly well-curated. We found
+              exactly what our Dog needed for a happy hop."
+            </p>
+            <span class="testimonial-author">Elena R.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- სქროლვადი ტექსტის ბანერი -->
+    <div class="marquee-banner">
+      <div class="marquee-content">
+        <span
+          >Earth-First • Eco-friendly • Recycled Materials • Hand-Selected •
+          Earth-First • Eco-friendly • Recycled Materials • Hand-Selected •
+        </span>
+        <span
+          >Earth-First • Eco-friendly • Recycled Materials • Hand-Selected •
+          Earth-First • Eco-friendly • Recycled Materials • Hand-Selected •
+        </span>
+      </div>
+    </div>
+
+    <!-- ფუთერი (Reveal Effect-ით) -->
+    <footer class="about-footer">
+      <div class="footer-inner">
+        <div class="footer-left-content">
+          <div class="footer-logo">WAGORA</div>
+
+          <ul class="footer-links">
+            <li><a href="#">Accessibility Statement</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+
+          <div class="footer-contact">
+            <p>500 Terry Francine Street,<br />San Francisco, CA 94158</p>
+            <p><a href="mailto:info@mysite.com">info@mysite.com</a></p>
+            <p>123-456-7890</p>
+          </div>
+
+          <div class="footer-socials">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+
+          <div class="footer-bottom-text">
+            <p>© 2035 by Wagora.</p>
+            <p>Powered and secured by <a href="#">Wix</a></p>
+          </div>
+        </div>
+
+        <div class="footer-right-image">
+          <!-- სურათი, რომელიც ფოტოზეა -->
+          <img
+            src="https://static.wixstatic.com/media/c837a6_2797fb3fdf7a4d9da2b56c855a4a2b8a~mv2.png"
+            alt="Dog with toy"
+          />
+        </div>
+      </div>
+    </footer>
+  </body>
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const navMenu = document.getElementById("nav-menu");
+
+    hamburger.onclick = () => {
+      hamburger.classList.toggle("active");
+      navMenu.classList.toggle("active");
+    };
+  </script>
+</html>
